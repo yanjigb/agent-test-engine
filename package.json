@@ -1,18 +1,24 @@
 {
   "name": "agent-test-engine",
   "version": "1.0.0",
-  "description": "",
+  "description": "Automated repository analysis and AI agent testing CLI",
   "types": "modules",
   "bin": {
     "agent-test-engine": "./dist/src/cli/index.js"
   },
   "scripts": {
-    "dev": "tsx src/cli/index.ts",
     "build": "tsc",
+    "dev": "tsx src/cli/index.ts",
+    "start": "node dist/cli/index.js",
     "test": "vitest run",
     "test:watch": "vitest"
   },
-  "keywords": [],
+  "keywords": [
+    "testing",
+    "test-automation",
+    "ai-agent",
+    "repository-analysis"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
@@ -20,6 +26,7 @@
     "chalk": "^6.0.1",
     "commander": "^15.1.0",
     "fast-glob": "^3.3.3",
+    "ora": "^10.0.0",
     "ts-morph": "^28.0.0",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
